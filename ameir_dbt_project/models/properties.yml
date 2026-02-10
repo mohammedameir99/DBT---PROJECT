@@ -1,0 +1,28 @@
+version: 2
+
+models:
+  - name: bronze_date
+
+  - name: bronze_product
+
+  - name: bronze_sales
+    columns:
+      - name: sales_id
+        tests:
+          - unique
+          - not_null
+      - name: gross_amount
+        tests:
+          - not_null
+
+  - name: bronze_store
+    columns:
+      - name: store_sk
+        tests:
+          - unique
+          - not_null
+      - name: country
+        tests:
+          - accepted_values:
+              values: ["USA", "Canada", "Mexico"]
+              severity: warn
