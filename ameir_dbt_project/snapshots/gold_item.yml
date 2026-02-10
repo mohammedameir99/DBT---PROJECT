@@ -3,7 +3,7 @@ snapshots:
     relation: ref('source_gold_itmes')
     config:
       schema: gold
-      database: bundles
+      database: '{{ target.catalog }}'
       unique_key: id
       strategy: timestamp
       updated_at: updateDATE
