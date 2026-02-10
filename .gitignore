@@ -8,3 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+
+# secrets
+profiles.yml
+ameir_dbt_project/tests/profilesdbt.yml
+**/profiles*.yml
+**/profiles*.yaml
+
